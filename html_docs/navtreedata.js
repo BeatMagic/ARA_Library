@@ -24,7 +24,7 @@
 */
 var NAVTREE =
 [
-  [ "ARA SDK 2.2.0", "index.html", [
+  [ "ARA SDK 2.3.0", "index.html", [
     [ "Introduction", "intro.html", [
       [ "Welcome", "intro.html#sec_Welcome", null ],
       [ "About ARA", "intro.html#autotoc_md0", null ]
