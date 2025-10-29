@@ -16,7 +16,7 @@
 # limitations under the License.
 # ======================
 
-cmake_minimum_required(VERSION 3.4 FATAL_ERROR)
+cmake_minimum_required(VERSION 3.6 FATAL_ERROR)
 
 if(ARA_API_DIR)
     # normalize path if provided (and if relative path, assume it's relative to the top-level project)
